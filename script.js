@@ -9,10 +9,13 @@ const loginUrl = `${baseUrl}/preview/23n0YsF8qhJcW9PpeQJu`
 
 if (localStorage.getItem("_ud") == null) {
     console.log(localStorage.getItem("_ud"));
+    
     if (window.location.href != loginUrl) {
-        localStorage.clear();
-        sessionStorage.clear();
-        window.location.replace(loginUrl);
+        console.log("NOT LOGIN PAGE");
+        // localStorage.clear();
+        // sessionStorage.clear();
+        // window.location.replace(loginUrl);
+        
     } else {
         localStorage.clear();
         sessionStorage.clear();
