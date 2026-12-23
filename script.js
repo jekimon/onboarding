@@ -4,7 +4,8 @@
 * author: Jek Tibayan
 * company: Insert Fuel
 */
-const loginUrl = 'https://engine.insertfuel.com/v2/preview/23n0YsF8qhJcW9PpeQJu'
+const baseUrl = window.location.origin;
+const loginUrl = `${baseUrl}/v2/preview/23n0YsF8qhJcW9PpeQJu`
 
 if (localStorage.getItem("_ud") == null) {
     console.log(localStorage.getItem("_ud"));
