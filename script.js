@@ -7,6 +7,7 @@
 const loginUrl = 'https://engine.insertfuel.com/v2/preview/23n0YsF8qhJcW9PpeQJu'
 
 if (localStorage.getItem("_ud") == null) {
+    console.log(localStorage.getItem("_ud"));
     if (window.location.href != loginUrl) {
         localStorage.clear();
         sessionStorage.clear();
@@ -16,7 +17,9 @@ if (localStorage.getItem("_ud") == null) {
         sessionStorage.clear();
     }
 } else {
-
+    
+    console.log(localStorage.getItem("_ud"));
+    
     if (window.location.href == loginUrl) {
         localStorage.clear();
         sessionStorage.clear();
