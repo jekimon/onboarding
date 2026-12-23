@@ -12,9 +12,9 @@ if (localStorage.getItem("_ud") == null) {
     
     if (window.location.href != loginUrl) {
         console.log("NOT LOGIN PAGE");
-        // localStorage.clear();
-        // sessionStorage.clear();
-        // window.location.replace(loginUrl);
+        localStorage.clear();
+        sessionStorage.clear();
+        window.location.replace(loginUrl);
         
     } else {
         localStorage.clear();
